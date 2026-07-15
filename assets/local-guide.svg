@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Local guide in the Gorilla Highlands</title>
+  <desc id="desc">A stylised local guide looking across green mountains, terraced hills and a lake.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d995"/>
+      <stop offset=".58" stop-color="#b8d0bd"/>
+      <stop offset="1" stop-color="#f7f2e7"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect x="12" y="12" width="696" height="596" rx="42"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect x="12" y="12" width="696" height="596" fill="url(#bg)"/>
+    <circle cx="570" cy="105" r="55" fill="#fff1c8" opacity=".75"/>
+    <path d="M-20 385 122 205l88 116 104-160 124 177 95-120 216 192v120H-20Z" fill="#6c9872"/>
+    <path d="M-20 412 142 282l88 92 122-133 111 123 99-89 187 145v110H-20Z" fill="#2f694d"/>
+    <path d="M-20 452c132-28 232-17 347 14 147 40 244 15 422-24v180H-20Z" fill="#76a5a4"/>
+    <g opacity=".38" fill="none" stroke="#f7f2e7" stroke-width="6">
+      <path d="M-10 359c100-18 174-2 243 24"/>
+      <path d="M-5 389c102-20 185-6 262 22"/>
+      <path d="M440 355c87-18 166-12 280 18"/>
+    </g>
+    <g transform="translate(125 143)">
+      <path d="M160 144c0-66 35-112 85-112s85 46 85 112c0 53-35 92-85 92s-85-39-85-92Z" fill="#6b3f27"/>
+      <path d="M151 143c-11-85 25-132 94-132 62 0 105 38 96 132-26-33-55-49-92-49-38 0-70 16-98 49Z" fill="#0d3327"/>
+      <path d="M188 149c17-9 32-9 47 0M257 149c17-9 32-9 47 0M230 190c12 8 28 8 40 0" fill="none" stroke="#2a1b14" stroke-width="6" stroke-linecap="round"/>
+      <path d="M145 259c61-30 137-30 200 0 44 21 71 73 82 167H64c11-94 38-146 81-167Z" fill="#123f30"/>
+      <path d="M150 268c44 35 79 50 95 50s52-15 96-50l24 40c-52 45-91 65-120 65-28 0-68-20-119-65Z" fill="#d2a84d"/>
+      <path d="M64 426h363v95H64Z" fill="#0a2b21"/>
+      <path d="M90 320c-48 33-72 80-83 147M400 320c47 33 71 80 83 147" fill="none" stroke="#6b3f27" stroke-width="27" stroke-linecap="round"/>
+      <path d="M128 33c27-35 75-52 118-52 48 0 87 17 117 52-44-15-81-20-117-20-39 0-78 6-118 20Z" fill="#d2a84d"/>
+    </g>
+    <g transform="translate(522 410)">
+      <path d="M0 0v128" stroke="#8a5d32" stroke-width="13" stroke-linecap="round"/>
+      <path d="M0 14c-28-36-58-26-67 6 27-3 47 5 67 25M0 35c31-38 64-24 72 10-31-5-52 4-72 27" fill="#2b7659"/>
+    </g>
+  </g>
+  <rect x="12" y="12" width="696" height="596" rx="42" fill="none" stroke="#123f30" stroke-width="8"/>
+</svg>
